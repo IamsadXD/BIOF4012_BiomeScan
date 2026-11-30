@@ -71,6 +71,42 @@ Visit frequency and price per visit should therefore be the first things tested 
   - Shenzhen spent CNY148M treating 347,000 mu of Mikania in 2021-25.
   - Guangdong allocated CNY319M for forestry pest control, Mikania included, in 2024-25.
 
+## Expansion species
+
+The roadmap mentions "further invasive plants, animals and harmful insects" but names no targets. This section checks candidates against official Hong Kong sources. It is kept separate from the core ranges above. Every expansion line is unvalidated and needs its own evidence gate before it appears in a pitch. The five other species named in the repository (*Phanera glauca*, *Bauhinia championii*, *Byttneria aspera*, *Dalbergia benthamii*, *Paederia foetida*) are native climbers used as classifier confusers; they are not targets and have no market.
+
+| Species | Status in Hong Kong and manager | Official figure and source | Observability | Assumption | Low (HK$M) | High (HK$M) |
+|---|---|---|---|---|---|---|
+| Exotic mangroves *Sonneratia apetala* and *S. caseolaris*, Inner Deep Bay | AFCD names them a recognised invasive alien species and removes them regularly. WWF manages the Mai Po Nature Reserve under AFCD service contracts. | Trees removed: 9,400 (2018), 4,100 (2019), 7,950 (2020), 8,650 (2022), about 10,370 (2024). Ramsar site about 1,540 ha, "more than half" shallow bay with mudflats and mangroves (WWF plan 2024-29). No removal cost published. | Good. The trees are emergent canopy on open mudflat. Published results: a national Sentinel-1/2 map at 97.0% overall accuracy; UAV segmentation with F1 0.86. Seedlings and tidal access are the limits. | 750 ha surveyed (half the site), 1-2 surveys a year (target removal, then check regrowth) at HK$500-1,200/ha | 0.38 | 1.80 |
+| Invasive plants in Mai Po Nature Reserve (*Leucaena leucocephala*, *Typha*, *Mikania* on bunds) | Listed for control in WWF's management plan, which tracks "locations of invasive tree managed" by field verification | Reserve area 380 ha (WWF plan 2024-29). No area infested or spend published. | Plausible for *Leucaena* and *Typha* stands; *Mikania* faces the limits already described for the core work | 380 ha, 1 survey a year at HK$500-1,200/ha; priced as its own survey, though in practice it would share flights with the row above | 0.19 | 0.46 |
+| **Expansion SAM** | | | | | **0.57** | **2.26** |
+
+**Not sizeable from public data.** These are not invented here:
+
+- **Water hyacinth and other floating weeds:** observable (Sentinel-2 studies report 87-90% overall accuracy), but no Hong Kong area, tonnage or contract figure was found. Needed: area or tonnage cleared from channels, reservoirs and ponds by DSD, FEHD or WSD.
+- ***Leucaena* and *Ipomoea cairica* outside Mai Po:** both are listed in EIA flora surveys and KFBG's weed guide. No official area or spend was found. Needed: a departmental clearance area or contract line.
+- **Brown root rot (*Phellinus noxius*):** handled by the Development Bureau's tree management guidance as a tree disease, not on AFCD's invasive species list. Crown decline is visible late, but diagnosis needs ground or lab testing. No current infected-tree count was found. Needed: the annual number of infected or suspect trees.
+- ***Spartina* (cordgrass):** no official Hong Kong record was found.
+
+**Excluded because a camera cannot observe the target:**
+
+- **Red imported fire ant:** AFCD found mounds in 2005. The ants live in soil and turf; a mound is at best an indirect sign.
+- **Apple snail (*Pomacea canaliculata*):** lives underwater in wetlands and crops.
+- **House crow:** AFCD monitors and removes a population of roughly 100 birds; this is not a survey market.
+- **Pine wilt nematode:** lives inside the wood, and AFCD concluded in 1999 (1 of about 1,300 samples infested) that a large control programme was not needed.
+
+**Effect on totals.** For TAM, the same method as the core gives:
+
+- Ramsar site, 1,540 ha x 1 survey x HK$500-1,200 = HK$0.77-1.85M.
+- China-wide *S. apetala*, 3,675 ha in 2024 (Li et al. 2026) x 1 survey x HK$500-1,200 = HK$1.84-4.41M. This is a national figure; the core TAM covers Guangdong only. Much of it is planted deliberately, so the mainland buyer is unclear.
+
+| | Core | Expansion | Core plus expansion |
+|---|---|---|---|
+| SAM (HK$M a year) | 8.5-18.0 | 0.6-2.3 | 9.1-20.2 |
+| TAM (HK$M a year) | 107.8-245.3 | 2.6-6.3 | 110.4-251.6 |
+
+Expansion adds about 7-13% to SAM and 2-3% to TAM. SOM is unchanged, because no expansion sale is assumed by year 3. The candid reading: the one expansion target with documented recurring government work is *Sonneratia*. That work is counted in trees removed, not hectares or dollars. Interviews with AFCD's wetland team and WWF would have to show whether a map would change where removal crews go.
+
 ## What would change the numbers
 
 These interview findings would replace assumptions with evidence:
@@ -103,3 +139,17 @@ A single paid repeat engagement would be stronger evidence than any of these est
 - IPBES invasive alien species assessment, as reported by ScienceDaily: https://www.sciencedaily.com/releases/2023/09/230907162622.htm
 - Vendor estimates (low confidence): https://www.fortunebusinessinsights.com/press-release/drone-services-market-9821 and https://www.businesswire.com/news/home/20240522437335/en/
 - Technical results: [Mikania reference findings](../mikania-reference-pipeline.md)
+
+Expansion species:
+
+- AFCD, Overview of Invasive Alien Species (Mikania, *Sonneratia*, house crow): https://www.afcd.gov.hk/english/conservation/hkbiodiversity/Invasive_Alien_Species/ias.html
+- AFCD BSAP progress papers to ACE (*Sonneratia* removed 2018-2022): https://www.afcd.gov.hk/english/conservation/Con_hkbsap/bsap2016/files/ACE_Paper_3_2019.pdf, https://www.afcd.gov.hk/english/conservation/Con_hkbsap/bsap2016/files/ACE_Paper_4_2020.pdf, https://www.afcd.gov.hk/english/conservation/Con_hkbsap/bsap2016/files/ACE_Paper_9_2021.pdf, ACE Paper 15/2023: https://www.afcd.gov.hk/english/conservation/Con_hkbsap/bsap2016/files/ACE_Paper_15_2023.pdf
+- AFCD Environmental Report 2024 (about 10,370 trees removed in 2024): https://www.afcd.gov.hk/english/publications/publications_env/files/Environmental_Report_2024_Eng.pdf
+- AFCD, Mai Po Inner Deep Bay Ramsar Site (about 1,540 ha): https://www.afcd.gov.hk/english/conservation/con_wet/con_wet_look_des/con_wet_look_des.html
+- WWF-Hong Kong, Mai Po Nature Reserve Management Plan 2024-2029 (380 ha; invasive species controls): https://wwfhk.awsassets.panda.org/downloads/mpmp-2024-2029-external-version-june-7_1.pdf
+- Li et al. (2026), Earth's Future, *S. apetala* in China 3,675 ha in 2024, 97.0% accuracy: https://doi.org/10.1029/2025EF006854
+- RDMSegNet UAV segmentation of *S. apetala* (Int. J. Remote Sensing, 2026): https://www.tandfonline.com/doi/full/10.1080/01431161.2026.2668092
+- Genus-level mapping of floating aquatic vegetation with Sentinel-2 (Remote Sensing, 2022): https://doi.org/10.3390/rs14133013
+- LCQ1, Infection of pine trees, 4 June 2008: https://www.info.gov.hk/gia/general/200806/04/P200806040128.htm
+- AFCD press release on red imported fire ants, 29 January 2005: https://www.afcd.gov.hk/english/publications/publications_press/pr486.html
+- Development Bureau, brown root rot policy blog: https://www.devb.gov.hk/en/home/Blog_Archives1/index_id_188.html

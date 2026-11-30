@@ -190,253 +190,300 @@ figure2(FIG2)
 TITLE = "Mapping invasive species from drones: the science and market for Biomescan in Hong Kong"
 
 ABSTRACT = (
-    "Invasive species impose large and rising costs. Biomescan is a Hong Kong start-up concept that proposes drone "
-    "surveys for two targets: the invasive vine *Mikania micrantha*, and visible standing water "
-    "that may serve as breeding habitat for the mosquito *Aedes albopictus*. This review assesses "
-    "the science and the market. Hyperspectral imaging can separate plant "
-    "species through differences in leaf chemistry, and image-based studies of *Mikania* report "
-    "88.7–94.5% accuracy, but these figures rest on small or randomly divided test sets, and "
-    "validation on spatially separate test areas can remove much of the apparent accuracy. "
-    "Public DNA reference sequences are also missing for a native look-alike species. In "
-    "Biomescan's research demonstrator, which uses simulated Hong Kong scenes, hyperspectral "
-    "features outperformed an ordinary colour camera when the vine was not flowering, but "
-    "uncertainty across three test sites remained wide. Bottom-up estimates put the market "
-    "Biomescan could realistically win at HK$0.5–1.2 million a year by year 3, against "
-    "government drone teams and many licensed drone operators. We conclude that Biomescan's case "
-    "rests not on flying drones but on verified reference libraries, honest validation and "
-    "outputs that change field decisions, all of which still need field evidence and paying "
-    "pilots."
+    "Invasive species impose large and rising costs. Biomescan is a Hong Kong start-up concept "
+    "proposing drone surveys for two targets: the invasive vine *Mikania micrantha*, and visible "
+    "standing water where the mosquito *Aedes albopictus* may breed. Image-based studies of *Mikania* report 88.7–94.5% accuracy, but on "
+    "small or randomly divided test sets, and validation on spatially separate areas can remove "
+    "much apparent accuracy. Public DNA reference sequences are missing for a native look-alike. "
+    "In Biomescan's demonstrator, which uses simulated Hong Kong scenes, hyperspectral features "
+    "outperformed an ordinary colour camera on non-flowering vines, but uncertainty across three "
+    "test sites remained wide. Bottom-up estimates put the obtainable market at HK$0.5–1.2 "
+    "million a year by year 3, against government drone teams and many licensed operators. Among "
+    "other invaders the government names, only exotic *Sonneratia* mangroves combine recurring "
+    "removal with plausible aerial mapping; priority invasive animals cannot be seen from the "
+    "air. Biomescan's case rests not on flying drones but on verified reference libraries, honest "
+    "validation and decision-ready outputs, all still needing field evidence and paying pilots."
 )
 
-# Each entry: ("h1"|"h2", text) or ("p", text) or ("fig", n) or ("table", n)
+# Each entry: ("h1"|"h2", text) or ("p", text) or ("fig", n) or ("table", n).
+# Citations are written [@key] or [@key1; @key2] and numbered by first appearance.
 BODY = [
     ("h1", "Introduction"),
     ("h2", "The cost of finding invaders late"),
-    ("p", "Biological invasions cost at least US$1.288 trillion between 1970 and 2017; costs have "
-          "risen about threefold per decade (1). *Mikania micrantha* (mile-a-minute weed) shows why. It has "
-          "spread widely across southern China since the 1980s, damaging many ecosystems, and no "
-          "natural control has been achieved (2). Wind-borne seeds and stem "
-          "fragments spread it, and slashing can increase regrowth (3). Its genome study found a whole-genome duplication, "
-          "night-time carbon dioxide uptake and efficient stem photosynthesis (4). In Guangdong, "
-          "forest land with *Mikania* fell from 803,700 mu in 2021 to 517,500 mu (about 34,500 ha) "
-          "in 2024, and the province allocated CNY319 million to "
-          "forest-pest control, including *Mikania*, for 2024–25 (5). Hong Kong has no current "
-          "official estimate; the latest, about 100 ha, dates from 2002 (Biomescan compilation of "
+    ("p", "Biological invasions cost at least US$1.288 trillion between 1970 and 2017, and costs "
+          "have risen about threefold per decade [@diagne]. *Mikania micrantha* (mile-a-minute "
+          "weed) shows why. Wind-borne seeds and stem fragments spread it, and slashing can "
+          "increase regrowth [@day]. Its genome study found a whole-genome duplication, "
+          "night-time carbon dioxide uptake and efficient stem photosynthesis [@liu]. In "
+          "Guangdong, forest land with *Mikania* fell from 803,700 mu in 2021 to 517,500 mu "
+          "(about 34,500 ha) in 2024, and the province allocated CNY319 million to forest-pest "
+          "control, including *Mikania*, for 2024–25 [@gd]. Hong Kong has no current official "
+          "estimate; the latest, about 100 ha, dates from 2002 (Biomescan compilation of "
           "government records)."),
     ("p", "A second target, the dengue vector *Aedes albopictus*, breeds in small pools of "
-          "standing water. Since August 2025 the Food and Environmental Hygiene "
-          "Department (FEHD) has extended enhanced control to areas where the gravidtrap index, "
-          "the percentage of monitoring traps that detect the mosquito, lies between 10% and 20% "
-          "(6). Hong Kong populations already resist several common insecticides (7), so removing "
+          "standing water. Since August 2025 the Food and Environmental Hygiene Department (FEHD) "
+          "has extended enhanced control to areas where the gravidtrap index, the percentage of "
+          "monitoring traps that detect the mosquito, lies between 10% and 20% [@legco]. Hong "
+          "Kong populations already resist several common insecticides [@han], so removing "
           "breeding water matters more."),
     ("h2", "Biomescan in brief"),
     ("p", "Biomescan proposes repeatable unmanned aerial vehicle (UAV), or drone, surveys that "
           "tell field teams where to work (Fig. 1). For *Mikania*, a visible and near-infrared "
           "(VNIR, 400–1000 nm) hyperspectral camera records reflectance in many narrow wavebands. "
-          "A machine-learning classifier, trained on field spectra whose species is confirmed by DNA "
-          "barcoding (identifying a specimen from a short standard gene sequence), maps the vine. A geographic information system (GIS) then ranks work units, "
-          "and repeat surveys measure regrowth. A planned second workstream would use a "
-          "shortwave-infrared (SWIR, 900–1700 nm) camera to map visible standing water for "
-          "inspection; it cannot observe mosquitoes, larvae or eggs. Only the *Mikania* workflow "
-          "exists, as a demonstrator on simulated Hong Kong scenes; Biomescan has no customers or "
-          "contracts."),
+          "A machine-learning classifier, trained on field spectra whose species is confirmed by "
+          "DNA barcoding (identifying a specimen from a short standard gene sequence), maps the "
+          "vine. A geographic information system (GIS) then ranks work units, and repeat surveys "
+          "measure regrowth. A planned second workstream would use a shortwave-infrared (SWIR, "
+          "900–1700 nm) camera to map visible standing water for inspection; it cannot observe "
+          "mosquitoes, larvae or eggs. Only the *Mikania* workflow exists, as a demonstrator on "
+          "simulated Hong Kong scenes; Biomescan has no customers or contracts."),
     ("fig", 1),
     ("h1", "The technology and the proposed service"),
     ("h2", "Why hyperspectral sensing could separate a vine from its neighbours"),
     ("p", "Leaf reflectance rises steeply between 680 and 750 nm. The position of this rise, the "
           "red edge, shifts with chlorophyll concentration and is suited to early stress "
-          "detection (8). Hyperspectral sensors resolve such features and can detect invaders at "
-          "species level across many ecosystem types (9). In Hawaii, airborne imaging spectroscopy "
-          "fused with LiDAR (laser ranging) mapped three invasive tree species with detection "
-          "errors below 6.8% for canopies of about 7 m² but below 18.6% for about 2 m² (10), "
-          "consistent with the wider difficulty of detecting small, nascent populations (11). For "
-          "*Mikania*, a convolutional neural network (CNN) applied to UAV colour images reached "
-          "94.50% accuracy on 400 test samples (12), and hyperspectral images at 450–998 nm "
-          "classified by random forest reached 88.71% (13)."),
+          "detection [@horler]. Hyperspectral sensors resolve such features and can detect "
+          "invaders at species level across many ecosystem types [@he]. In Hawaii, airborne "
+          "imaging spectroscopy fused with LiDAR (laser ranging) mapped three invasive tree "
+          "species with detection errors below 6.8% for canopies of about 7 m² but below 18.6% "
+          "for about 2 m² [@asner]. For *Mikania*, a convolutional neural network (CNN) applied "
+          "to UAV colour images reached 94.50% accuracy on 400 test samples [@qiao], and "
+          "hyperspectral images at 450–998 nm classified by random forest reached 88.71% "
+          "[@huang]."),
     ("h2", "Evidence gaps in validation and labels"),
-    ("p", "When data are spatially or hierarchically structured, "
-          "random cross-validation seriously underestimates prediction error, and blocked "
-          "cross-validation is nearly always more appropriate (14). In UAV tree-species mapping, "
-          "random hold-outs overestimated CNN performance by up to 28% relative to spatially "
-          "blocked hold-outs (15). Neither *Mikania* abstract reports a test on separate sites "
-          "(Table 1). Labels are also weak. Public sequence databases identified only about "
-          "81% of curated plant specimens to species (16), and label errors occur even in widely "
-          "used benchmark datasets (17). The recommended core plant barcode, rbcL plus matK (18), "
-          "cannot help where references are missing: Biomescan's search of 185 public sequences "
-          "found one rbcL, one ITS2 and no matK record for the native look-alike *Mikania "
-          "cordata*."),
+    ("p", "When data are spatially or hierarchically structured, random cross-validation "
+          "seriously underestimates prediction error, and blocked cross-validation is nearly "
+          "always more appropriate [@roberts]. In UAV tree-species mapping, random hold-outs "
+          "overestimated CNN performance by up to 28% relative to spatially blocked hold-outs "
+          "[@kattenborn]. Neither *Mikania* abstract reports a test on separate sites (Table 1). "
+          "Labels are also weak: public sequence databases identified only about 81% of curated "
+          "plant specimens to species [@meiklejohn]. The recommended core plant barcode, rbcL "
+          "plus matK [@cbol], cannot help where references are missing: Biomescan's search of "
+          "185 public sequences found one rbcL, one ITS2 and no matK record for the native "
+          "congener *Mikania cordata*."),
     ("table", 1),
     ("h2", "What the demonstrator shows"),
-    ("p", "Biomescan's demonstrator applies these lessons (Fig. 2). During simulated "
+    ("p", "Biomescan's demonstrator applies these lessons (Fig. 2). Its classifier must not flag "
+          "five native look-alike climbers, *Phanera glauca* (syn. *Bauhinia glauca*), *Bauhinia "
+          "championii*, *Byttneria aspera*, *Dalbergia benthamii* and *Paederia foetida*, grouped "
+          "into three spectral classes; they are confusers, not targets. During simulated "
           "flowering every sensor separated *Mikania* perfectly, so the case for VNIR rests on "
-          "foliage. On simulated non-flowering scenes, VNIR separated *Mikania* from "
-          "native climbers with 68.7% balanced accuracy and a 7.9% false-positive rate, against "
-          "53.1% and 13.5% for a colour camera. Holding out one whole site at a time gave 80.4%, "
-          "but the 95% confidence interval of 50.8–98.0% shows that three sites are too few. On "
-          "real Botswana satellite hyperspectral imagery, random pixel splitting reported 93.7% "
-          "accuracy where spatially blocked validation reported 58.9%. These test the pipeline, "
-          "not field performance."),
+          "foliage. On simulated non-flowering scenes, VNIR separated *Mikania* from these "
+          "climbers with 68.7% balanced accuracy and a 7.9% false-positive rate, against 53.1% "
+          "and 13.5% for a colour camera. Holding out one whole site at a time gave 80.4%, but "
+          "the 95% confidence interval of 50.8–98.0% shows three sites are too few. On real "
+          "Botswana satellite imagery, random pixel splitting reported 93.7% accuracy where "
+          "spatially blocked validation reported 58.9%. These test the pipeline, not field "
+          "performance."),
     ("fig", 2),
     ("h2", "The service in detail"),
     ("p", "Each survey would deliver a species and abundance map, severity-ranked work units in "
-          "standard GIS formats and, after resurvey, a regrowth layer. The durable asset is the reference library linking "
-          "each spectrum to a specimen, DNA identification, location and season. "
-          "For standing water, a UAV deep-learning detector located 97% of potential *Aedes "
-          "albopictus* breeding containers in one Chinese community (19); whether SWIR does better on "
-          "Hong Kong sites is untested."),
+          "standard GIS formats and, after resurvey, a regrowth layer. For standing water, a UAV deep-learning detector located 97% of potential "
+          "*Aedes albopictus* breeding containers in one Chinese community [@yu]; whether SWIR "
+          "does better on Hong Kong sites is untested."),
     ("h1", "The market: customers, competitors and size"),
     ("h2", "Customers and demand"),
     ("p", "Demand for the underlying work is established; demand for Biomescan's survey is not. "
           "Hong Kong had 1,602 active construction sites in December 2025, 150 of them large and "
-          "111 medium (20). FEHD spent HK$811 million on pest and rodent control services in "
-          "2025–26 (6), and the Agriculture, Fisheries and Conservation Department (AFCD) includes "
-          "*Mikania* removal in habitat-maintenance contracts (Biomescan review of tender "
-          "documents). Likely buyers are construction contractors, pest-control operators, ecology "
-          "consultancies, AFCD and conservation groups, none yet interviewed."),
+          "111 medium [@csd]. FEHD spent HK$811 million on pest and rodent control services in "
+          "2025–26 [@legco], and the Agriculture, Fisheries and Conservation Department (AFCD) "
+          "includes *Mikania* removal in habitat-maintenance contracts (Biomescan review of "
+          "tender documents). Likely buyers are construction contractors, pest-control operators, "
+          "ecology consultancies, AFCD and conservation groups, none yet interviewed."),
     ("h2", "Competitors and substitutes"),
-    ("p", "Flying is not a differentiator. FEHD already deploys its own drones with 3D mapping to "
-          "find concealed stagnant water (6), and 164 organisations, including several target "
+    ("p", "Flying is not a differentiator. FEHD already flies its own drones with 3D mapping to "
+          "find concealed stagnant water [@legco], and 164 organisations, including target "
           "contractors, hold advanced drone-operation permission (Biomescan compilation of Civil "
           "Aviation Department records). Pest-control firms sell inspection programmes, walking "
-          "checks are cheap, and the maximum fine for mosquito breeding, HK$25,000, caps what a "
-          "site will pay to avoid it. Biomescan must instead supply what these substitutes "
-          "lack: verified species identities, accuracy measured on independent sites, and outputs "
-          "that change where crews work."),
+          "checks are cheap, and the HK$25,000 maximum fine for mosquito breeding caps what a "
+          "site will pay. Biomescan must instead supply verified species identities, accuracy "
+          "measured on independent sites, and outputs that change where crews work."),
     ("h2", "Market size"),
-    ("p", "Table 2 gives bottom-up estimates from official counts and assumed prices; no "
-          "willingness to pay has been tested. The total addressable market (TAM: all eligible "
-          "units in Hong Kong and Guangdong) is HK$108–245 million a year. The serviceable "
-          "addressable market (SAM: Hong Kong services the current design could deliver) is "
-          "HK$8.5–18.0 million, and the serviceable obtainable market (SOM: a realistic share by "
-          "year 3) is HK$0.5–1.2 million. Unbuilt standing-water surveys dominate "
-          "SAM, and the *Mikania* component is least certain because local area data are 24 years "
+    ("p", "Table 2 gives bottom-up estimates; no "
+          "willingness to pay has been tested. For the core services, the total addressable "
+          "market (TAM: all eligible units in Hong Kong and Guangdong) is HK$108–245 million a "
+          "year, the serviceable addressable market (SAM: what the current design could deliver "
+          "in Hong Kong) HK$8.5–18.0 million, and the serviceable obtainable market (SOM: a "
+          "realistic share by year 3) HK$0.5–1.2 million. Unbuilt standing-water surveys dominate "
+          "SAM, and the *Mikania* line is least certain because local area data are 24 years "
           "old."),
+    ("h2", "Other invasive species"),
+    ("p", "Of the invasive species the Hong Kong government names, only the exotic mangroves "
+          "*Sonneratia apetala* and *S. caseolaris* in Inner Deep Bay combine a documented "
+          "recurring removal programme, 4,100–10,370 trees a year in 2018–2024 (AFCD figures; "
+          "Biomescan compilation), with plausible remote mapping: a Sentinel-1/2 satellite map of "
+          "*S. apetala* across China reached 97.0% overall accuracy [@li]. Because government "
+          "reporting counts trees or patches, not hectares or spend, the expansion estimate rests "
+          "on assumptions. It adds HK$0.6–2.3 million to SAM and HK$2.6–6.3 million to TAM; SOM "
+          "is unchanged because no expansion revenue is assumed. Priority invasive animals, the "
+          "red imported fire ant, apple snail and house crow, cannot be seen by an aerial camera, "
+          "which limits expansion to canopy and floating plants."),
     ("table", 2),
     ("h1", "Long-term vision"),
     ("h2", "Goals and milestones for the next three to five years"),
-    ("p", "In year 1, Biomescan will measure field spectra of *Mikania* and native climbers across "
-          "seasons, build a voucher- and barcode-verified library that adds *M. cordata* "
+    ("p", "In year 1, Biomescan will measure seasonal field spectra of *Mikania* and native "
+          "climbers, build a voucher- and barcode-verified library that adds *M. cordata* "
           "sequences, and compare SWIR with a colour camera on standing water and look-alike "
           "surfaces. It will proceed only if VNIR exceeds 75% species-versus-native accuracy on "
-          "held-out sites and SWIR shows a clear advantage. In years 2–3, paid pilots with "
-          "contractors and an ecology consultancy, reporting site- and season-blocked accuracy, "
-          "would test whether the SOM is reachable. In years 4–5, the library would "
-          "extend to Guangdong, where far more forest land carries *Mikania*, and further species "
-          "would enter only through the same evidence gates. Its lasting asset, the curated link between specimens, spectra, place and "
-          "season, is hard for drone operators to copy."),
+          "held-out sites and SWIR shows a clear advantage. In years 2–3, paid pilots "
+          "reporting site- and season-blocked accuracy would test whether the SOM is reachable. In years 4–5, the library would extend to "
+          "Guangdong and to *Sonneratia* mangroves; further plants with visible canopies or "
+          "floating mats would enter only through the same evidence gates, and animals hidden "
+          "from the air stay out of scope. Its lasting asset, the curated link between specimens, "
+          "spectra, place and season, is hard for drone operators to copy."),
 ]
 
 FIGURES = {
     1: (FIG1, "Figure 1. Proposed Biomescan survey workflow.",
-        "A drone (unmanned aerial vehicle, UAV) carrying a visible and near-infrared (VNIR) "
-        "hyperspectral camera surveys a site (box 1). A classifier, trained and validated on field "
-        "spectra verified by voucher specimens and DNA barcoding, maps *Mikania micrantha* (box 2). A "
-        "geographic information system (GIS) ranks work units for field crews (boxes 3–4), and a "
-        "repeat survey measures regrowth (box 5). The dashed box shows "
-        "the planned shortwave-infrared (SWIR) standing-water workstream. Only the *Mikania* loop "
-        "is implemented, as a research demonstrator on simulated scenes."),
+        "A drone (unmanned aerial vehicle, UAV) with a visible and near-infrared (VNIR) "
+        "hyperspectral camera surveys a site (box 1). A classifier trained on field spectra "
+        "verified by voucher specimens and DNA barcoding maps *Mikania micrantha* (box 2). A "
+        "geographic information system (GIS) ranks work units for crews (boxes 3–4); a repeat "
+        "survey measures regrowth (box 5). The dashed box is the planned shortwave-infrared "
+        "(SWIR) standing-water workstream. Only the *Mikania* loop exists, as a demonstrator on "
+        "simulated scenes."),
     2: (FIG2, "Figure 2. Sensor choice and validation design change apparent accuracy.",
         "(A) Balanced accuracy for *Mikania micrantha* against native climbers, and "
-        "false-positive rate, for three sensors outside the flowering season, from simulated "
-        "Hong Kong scenes, validated leave-one-site-out over six virtual sites; error bars "
-        "show one standard deviation. RGB, red-green-blue; VNIR, "
-        "visible and near-infrared. (B) Overall accuracy of the same random-forest pipeline on "
-        "real EO-1 Hyperion satellite imagery of Botswana when test "
-        "pixels are drawn at random or held out in spatial blocks; the error bar shows the 95% "
-        "bootstrap confidence interval across blocked folds."),
+        "false-positive rate, for three sensors outside flowering, on simulated Hong Kong scenes "
+        "validated leave-one-site-out over six virtual sites; error bars, one standard "
+        "deviation. RGB, red-green-blue; VNIR, visible and near-infrared. (B) Overall accuracy "
+        "of the same random-forest pipeline on real EO-1 Hyperion satellite imagery of Botswana "
+        "with random or spatially blocked test pixels; error bar, 95% bootstrap confidence "
+        "interval across blocked folds."),
 }
 
 TABLES = {
     1: ("Table 1. Published accuracy of image-based detection relevant to Biomescan.",
-        "Performance is as reported in each abstract and is not directly comparable, because "
-        "targets, classes and test designs differ. CNN, convolutional neural network; LiDAR, light "
+        "Figures are as reported in each abstract and not directly comparable. CNN, convolutional neural network; LiDAR, light "
         "detection and ranging; PCA, principal component analysis; RGB, red-green-blue colour "
         "imagery; UAV, unmanned aerial vehicle.",
         ["Study", "Target and sensor", "Method", "Reported performance", "Validation caveat"],
-        [["Asner et al. (10)", "Invasive trees, Hawaii; airborne imaging spectrometer and LiDAR",
-          "Spectral mixture analysis", "Detection error <6.8% at ~7 m², <18.6% at ~2 m²",
+        [["Asner et al. [@asner]", "Invasive trees, Hawaii; airborne imaging spectrometer and "
+          "LiDAR", "Spectral mixture analysis", "Detection error <6.8% at ~7 m², <18.6% at ~2 m²",
           "Airborne, not UAV; small canopies harder"],
-         ["Qiao et al. (12)", "*Mikania micrantha*; UAV RGB", "CNN (MmNet)",
+         ["Qiao et al. [@qiao]", "*Mikania micrantha*; UAV RGB", "CNN (MmNet)",
           "94.50% on 400 test samples", "Small test set; site independence not reported"],
-         ["Huang et al. (13)", "*Mikania micrantha*; hyperspectral imaging, 450–998 nm",
+         ["Huang et al. [@huang]", "*Mikania micrantha*; hyperspectral imaging, 450–998 nm",
           "Smoothing, PCA and random forest", "88.71% accuracy; kappa 0.774",
-          "Test design not reported in abstract"],
-         ["Kattenborn et al. (15)", "Tree species; UAV imagery", "CNN segmentation",
-          "Random hold-outs overestimated performance by up to 28%",
-          "Spatially blocked hold-outs as benchmark"]]),
+          "Test design not reported in abstract"]]),
     2: ("Table 2. Estimated annual market for Biomescan services.",
-        "All values are Biomescan estimates in Hong Kong dollars: official counts (5, 20) "
-        "multiplied by assumed prices of HK$3,000–6,000 per standing-water site visit (seven "
-        "wet-season visits a year), HK$500–1,200 per hectare of vegetation survey and "
-        "HK$30,000–80,000 per consultancy subcontract. No willingness to pay has been validated. "
-        "TAM, total addressable market; SAM, serviceable addressable market; SOM, serviceable "
-        "obtainable market; AFCD, Agriculture, Fisheries and Conservation Department.",
-        ["Market tier", "Scope", "Main components", "HK$ million per year"],
-        [["TAM", "Hong Kong and Guangdong, every eligible unit",
-          "1,602 construction sites; 44,842 ha of country parks; 34,500 ha of Guangdong forest "
-          "land with *Mikania*, three-fold search area", "108–245"],
-         ["SAM", "Hong Kong services the current design could deliver",
-          "261 large and medium sites; 40 consultancy projects; AFCD habitat sites; 1,000 ha of "
-          "*Mikania* hotspots surveyed twice", "8.5–18.0"],
-         ["SOM", "Obtainable by year 3",
-          "13 construction sites; 4–6 consultancy projects; one habitat-monitoring pilot",
-          "0.5–1.2"]]),
+        "All values are Biomescan estimates in Hong Kong dollars: official counts [@gd; @csd; "
+        "@li] multiplied by assumed prices of HK$3,000–6,000 per standing-water site visit "
+        "(seven wet-season visits a year), HK$500–1,200 per hectare of vegetation survey and "
+        "HK$30,000–80,000 per consultancy subcontract; values in HK$ million a year. No willingness to pay has "
+        "been validated. TAM, total addressable market; SAM, serviceable addressable market; "
+        "SOM, serviceable obtainable market; AFCD, Agriculture, Fisheries and Conservation "
+        "Department.",
+        ["Market tier", "Main components", "Core", "Expansion", "Core plus expansion"],
+        [["TAM", "1,602 construction sites; 44,842 ha of country parks; 34,500 ha of Guangdong "
+          "*Mikania* forest land; expansion: 1,540 ha Ramsar site, 3,675 ha of *S. apetala* "
+          "in China", "108–245", "2.6–6.3", "110.4–251.6"],
+         ["SAM", "261 large and medium sites; 40 consultancy projects; AFCD habitat sites; 1,000 "
+          "ha of *Mikania* hotspots; expansion: 750 ha of mangrove habitat, 380 ha Mai Po "
+          "reserve", "8.5–18.0", "0.6–2.3", "9.1–20.2"],
+         ["SOM", "13 construction sites; 4–6 consultancy projects; one habitat pilot; no "
+          "expansion sales", "0.5–1.2", "0", "0.5–1.2"]]),
 }
 
-REFERENCES = [
-    "Diagne, C., Leroy, B., Vaissière, A. C., Gozlan, R. E., Roiz, D., Jarić, I., et al. (2021) "
-    "High and rising economic costs of biological invasions worldwide. Nature. 592, 571-576",
-    "Zhang, L. Y., Ye, W. H., Cao, H. L., and Feng, H. L. (2004) *Mikania micrantha* H. B. K. in "
-    "China – an overview. Weed Res. 44, 42-49",
-    "Day, M. D., Clements, D. R., Gile, C., Senaratne, W. K. A. D., Shen, S., Weston, L. A., et "
-    "al. (2016) Biology and impacts of Pacific Islands invasive species. 13. *Mikania micrantha* "
-    "Kunth (Asteraceae). Pac Sci. 70, 257-285",
-    "Liu, B., Yan, J., Li, W., Yin, L., Li, P., Yu, H., et al. (2020) *Mikania micrantha* genome "
-    "provides insights into the molecular mechanism of rapid growth. Nat Commun. 11, 340",
-    "Department of Natural Resources of Guangdong Province (2025) Reply to proposal No. 1012 of "
-    "the Third Session of the 14th Guangdong Provincial People's Congress [in Chinese]. "
-    "https://nr.gd.gov.cn/gkmlpt/content/4/4742/post_4742701.html",
-    "Environment and Ecology Bureau and Food and Environmental Hygiene Department (2026) Pest "
-    "control and environmental hygiene enhancement work. LC Paper No. CB(2)479/2026(03). "
-    "https://www.legco.gov.hk/yr2026/english/panels/fseh/papers/fseh20260421-cb2-479-3-e.pdf",
-    "Han, S., Miot, E. F., Liao, Y., Khan, M. A., Rivot, M., Tang, L. T., et al. (2025) "
-    "Insecticide resistance levels, spatial distribution, and kdr mutations in the dengue vector "
-    "*Aedes albopictus* of Hong Kong. PLoS Negl Trop Dis. 19, e0013792",
-    "Horler, D. N. H., Dockray, M., and Barber, J. (1983) The red edge of plant leaf reflectance. "
-    "Int J Remote Sens. 4, 273-288",
-    "He, K. S., Rocchini, D., Neteler, M., and Nagendra, H. (2011) Benefits of hyperspectral "
-    "remote sensing for tracking plant invasions. Divers Distrib. 17, 381-392",
-    "Asner, G. P., Knapp, D. E., Kennedy-Bowdoin, T., Jones, M. O., Martin, R. E., Boardman, J., "
-    "et al. (2008) Invasive species detection in Hawaiian rainforests using airborne imaging "
-    "spectroscopy and LiDAR. Remote Sens Environ. 112, 1942-1955",
-    "Bradley, B. A. (2014) Remote detection of invasive plants: a review of spectral, textural "
-    "and phenological approaches. Biol Invasions. 16, 1411-1425",
-    "Qiao, X., Li, Y. Z., Su, G. Y., Tian, H. K., Zhang, S., Sun, Z. Y., et al. (2020) MmNet: "
-    "identifying *Mikania micrantha* Kunth in the wild via a deep convolutional neural network. "
-    "J Integr Agric. 19, 1292-1300",
-    "Huang, Y., Li, J., Yang, R., Wang, F., Li, Y., Zhang, S., et al. (2021) Hyperspectral imaging "
-    "for identification of an invasive plant *Mikania micrantha* Kunth. Front Plant Sci. 12, "
-    "626516",
-    "Roberts, D. R., Bahn, V., Ciuti, S., Boyce, M. S., Elith, J., Guillera-Arroita, G., et al. "
-    "(2017) Cross-validation strategies for data with temporal, spatial, hierarchical, or "
-    "phylogenetic structure. Ecography. 40, 913-929",
-    "Kattenborn, T., Schiefer, F., Frey, J., Feilhauer, H., Mahecha, M. D., and Dormann, C. F. "
-    "(2022) Spatially autocorrelated training and validation samples inflate performance "
-    "assessment of convolutional neural networks. ISPRS Open J Photogramm Remote Sens. 5, 100018",
-    "Meiklejohn, K. A., Damaso, N., and Robertson, J. M. (2019) Assessment of BOLD and GenBank – "
-    "their accuracy and reliability for the identification of biological materials. PLoS One. "
-    "14, e0217084",
-    "Northcutt, C., Jiang, L., and Chuang, I. (2021) Confident learning: estimating uncertainty "
-    "in dataset labels. J Artif Intell Res. 70, 1373-1411",
-    "CBOL Plant Working Group (2009) A DNA barcode for land plants. Proc Natl Acad Sci U S A. "
-    "106, 12794-12797",
-    "Yu, K., Wu, J., Wang, M., Cai, Y., Zhu, M., Yao, S., et al. (2024) Using UAV images and deep "
-    "learning in investigating potential breeding sites of *Aedes albopictus*. Acta Trop. 255, "
-    "107234",
-    "Census and Statistics Department (2026) Quarterly report of manual workers and vacancies at "
-    "construction sites, December 2025. "
-    "https://www.censtatd.gov.hk/en/wbr.html?ecode=B10500042025QQ04",
-]
+REFS = {
+    "diagne": "Diagne, C., Leroy, B., Vaissière, A. C., Gozlan, R. E., Roiz, D., Jarić, I., et al. "
+              "(2021) High and rising economic costs of biological invasions worldwide. Nature. "
+              "592, 571-576",
+    "day": "Day, M. D., Clements, D. R., Gile, C., Senaratne, W. K. A. D., Shen, S., Weston, L. "
+           "A., et al. (2016) Biology and impacts of Pacific Islands invasive species. 13. "
+           "*Mikania micrantha* Kunth (Asteraceae). Pac Sci. 70, 257-285",
+    "liu": "Liu, B., Yan, J., Li, W., Yin, L., Li, P., Yu, H., et al. (2020) *Mikania micrantha* "
+           "genome provides insights into the molecular mechanism of rapid growth. Nat Commun. "
+           "11, 340",
+    "gd": "Department of Natural Resources of Guangdong Province (2025) Reply to proposal No. 1012 "
+          "of the Third Session of the 14th Guangdong Provincial People's Congress [in Chinese]. "
+          "https://nr.gd.gov.cn/gkmlpt/content/4/4742/post_4742701.html",
+    "legco": "Environment and Ecology Bureau and Food and Environmental Hygiene Department (2026) "
+             "Pest control and environmental hygiene enhancement work. LC Paper No. "
+             "CB(2)479/2026(03). "
+             "https://www.legco.gov.hk/yr2026/english/panels/fseh/papers/fseh20260421-cb2-479-3-e.pdf",
+    "han": "Han, S., Miot, E. F., Liao, Y., Khan, M. A., Rivot, M., Tang, L. T., et al. (2025) "
+           "Insecticide resistance levels, spatial distribution, and kdr mutations in the dengue "
+           "vector *Aedes albopictus* of Hong Kong. PLoS Negl Trop Dis. 19, e0013792",
+    "horler": "Horler, D. N. H., Dockray, M., and Barber, J. (1983) The red edge of plant leaf "
+              "reflectance. Int J Remote Sens. 4, 273-288",
+    "he": "He, K. S., Rocchini, D., Neteler, M., and Nagendra, H. (2011) Benefits of hyperspectral "
+          "remote sensing for tracking plant invasions. Divers Distrib. 17, 381-392",
+    "asner": "Asner, G. P., Knapp, D. E., Kennedy-Bowdoin, T., Jones, M. O., Martin, R. E., "
+             "Boardman, J., et al. (2008) Invasive species detection in Hawaiian rainforests using "
+             "airborne imaging spectroscopy and LiDAR. Remote Sens Environ. 112, 1942-1955",
+    "qiao": "Qiao, X., Li, Y. Z., Su, G. Y., Tian, H. K., Zhang, S., Sun, Z. Y., et al. (2020) "
+            "MmNet: identifying *Mikania micrantha* Kunth in the wild via a deep convolutional "
+            "neural network. J Integr Agric. 19, 1292-1300",
+    "huang": "Huang, Y., Li, J., Yang, R., Wang, F., Li, Y., Zhang, S., et al. (2021) "
+             "Hyperspectral imaging for identification of an invasive plant *Mikania micrantha* "
+             "Kunth. Front Plant Sci. 12, 626516",
+    "roberts": "Roberts, D. R., Bahn, V., Ciuti, S., Boyce, M. S., Elith, J., Guillera-Arroita, "
+               "G., et al. (2017) Cross-validation strategies for data with temporal, spatial, "
+               "hierarchical, or phylogenetic structure. Ecography. 40, 913-929",
+    "kattenborn": "Kattenborn, T., Schiefer, F., Frey, J., Feilhauer, H., Mahecha, M. D., and "
+                  "Dormann, C. F. (2022) Spatially autocorrelated training and validation samples "
+                  "inflate performance assessment of convolutional neural networks. ISPRS Open J "
+                  "Photogramm Remote Sens. 5, 100018",
+    "meiklejohn": "Meiklejohn, K. A., Damaso, N., and Robertson, J. M. (2019) Assessment of BOLD "
+                  "and GenBank – their accuracy and reliability for the identification of "
+                  "biological materials. PLoS One. 14, e0217084",
+    "cbol": "CBOL Plant Working Group (2009) A DNA barcode for land plants. Proc Natl Acad Sci "
+            "U S A. 106, 12794-12797",
+    "yu": "Yu, K., Wu, J., Wang, M., Cai, Y., Zhu, M., Yao, S., et al. (2024) Using UAV images and "
+          "deep learning in investigating potential breeding sites of *Aedes albopictus*. Acta "
+          "Trop. 255, 107234",
+    "csd": "Census and Statistics Department (2026) Quarterly report of manual workers and "
+           "vacancies at construction sites, December 2025. "
+           "https://www.censtatd.gov.hk/en/wbr.html?ecode=B10500042025QQ04",
+    "li": "Li, Y., Zhao, C., Jia, M., Zhang, R., Ren, C., and Wang, Z. (2026) Expansion of exotic "
+          "mangroves *Sonneratia apetala* in China since start of the SDGs. Earths Future. 14, "
+          "e2025EF006854",
+}
+
+# Number references by first appearance across body text, legends and table cells.
+CITE = re.compile(r"\[(@[^\]]+)\]")
+
+
+def _texts_in_order():
+    for kind, val_ in BODY:
+        if kind in ("h1", "h2", "p"):
+            yield val_
+        elif kind == "fig":
+            yield FIGURES[val_][2]
+        elif kind == "table":
+            title, legend, header, rows = TABLES[val_]
+            yield legend
+            for row in rows:
+                yield from row
+
+
+ORDER = []
+for _t in _texts_in_order():
+    for _m in CITE.finditer(_t):
+        for _k in _m.group(1).split(";"):
+            _k = _k.strip().lstrip("@")
+            if _k not in REFS:
+                raise KeyError(f"unknown citation key {_k}")
+            if _k not in ORDER:
+                ORDER.append(_k)
+_unused = set(REFS) - set(ORDER)
+assert not _unused, f"references never cited: {_unused}"
+NUM = {k: i for i, k in enumerate(ORDER, start=1)}
+
+
+def resolve(text):
+    def rep(m):
+        nums = sorted(NUM[k.strip().lstrip("@")] for k in m.group(1).split(";"))
+        return "(" + ", ".join(map(str, nums)) + ")"
+    return CITE.sub(rep, text)
+
+
+BODY = [(k, resolve(v) if isinstance(v, str) else v) for k, v in BODY]
+FIGURES = {n: (p, t, resolve(l)) for n, (p, t, l) in FIGURES.items()}
+TABLES = {n: (t, resolve(l), h, [[resolve(c) for c in row] for row in rows])
+          for n, (t, l, h, rows) in TABLES.items()}
+REFERENCES = [REFS[k] for k in ORDER]
 
 # --------------------------------------------------------------------------
 # docx helpers
@@ -553,8 +600,7 @@ def build(word_total="[count]", abstract_words="[count]"):
     para(doc, "Biomescan; School of Biomedical Sciences, The University of Hong Kong",
          style=EXCLUDED_STYLE, align=WD_ALIGN_PARAGRAPH.CENTER)
     para(doc, "Correspondence: [Email]", style=EXCLUDED_STYLE, align=WD_ALIGN_PARAGRAPH.CENTER)
-    p = para(doc, f"Word count: {word_total} (title, abstract, main text, figure and table "
-                  f"legends, table text and references)", style=EXCLUDED_STYLE,
+    p = para(doc, f"Word count: {word_total} (title to references)", style=EXCLUDED_STYLE,
              align=WD_ALIGN_PARAGRAPH.CENTER)
     p.paragraph_format.space_before = Pt(260)
     br = p.add_run()
@@ -749,6 +795,20 @@ def check(doc, seq_text, legends):
     return problems
 
 
+def whole_file_count(doc):
+    """Upper-bound, Word-style count: all tokens, punctuation-only ones included."""
+    n = 0
+    for kind, obj in body_items(doc):
+        if kind == "p":
+            n += len(obj.text.split())
+        else:
+            for tc in obj._tbl.iter(qn("w:tc")):
+                text = "\n".join("".join(t.text or "" for t in p.iter(qn("w:t")))
+                                 for p in tc.iter(qn("w:p")))
+                n += len(text.split())
+    return n
+
+
 if __name__ == "__main__":
     build()
     doc, total, abstract, legends, seq = analyse()
@@ -760,7 +820,10 @@ if __name__ == "__main__":
     print(f"Abstract words: {abstract2}")
     for k, n in legends2.items():
         print(f"{k} legend words: {n}")
+    whole = whole_file_count(doc)
+    print(f"Whole-file count (every whitespace-separated token in every paragraph and table "
+          f"cell, title-page lines included, as Word counts): {whole}")
     print(f"References: {len(REFERENCES)}; title characters: {len(TITLE)}")
     print("Checks:", "all passed" if not issues else issues)
-    if total2 > 2500 or abstract2 > 250:
+    if total2 > 2500 or abstract2 > 250 or whole > 2500:
         raise SystemExit("word limit exceeded")
