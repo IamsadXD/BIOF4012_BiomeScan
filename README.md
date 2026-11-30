@@ -162,6 +162,8 @@ water/confuser measurements, ground checks, and a SWIR-versus-RGB benchmark.
 - [Pitch](docs/pitch/biomescan_pitch.md): positioning, spoken script, 12-slide outline, and gated ask ([refinement log](docs/pitch/refinement_log.md)).
 - [Company outreach](company%20outreach/README.md): 30 tailored copy-and-paste
   invitations organized into six weekly folders, including farm operators.
+- [Academic outreach](academic%20outreach/README.md): 10 unsent problem-first
+  invitations to HKU academics, with send order and routing.
 - [Customer discovery materials](docs/customer-discovery/README.md): BiomeScan
   interview questions, participant information and consent draft, interviewer
   guidelines, problem-first emails, and six weeks of company and farm outreach.

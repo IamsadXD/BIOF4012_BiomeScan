@@ -1,0 +1,19 @@
+Subject: Course project question on DNA reference gaps and invasive-species identification
+
+Dear Professor Leray,
+
+I am [Full name], a BSc(Bioinformatics) student in the School of Biomedical Sciences at The University of Hong Kong. As part of a course project, our team is studying whether gaps in public DNA references cause problems when identifying invasive species in Hong Kong, such as separating Mikania micrantha from Mikania cordata.
+
+Your work on GenBank reliability (PNAS, 2019) and BLAST identity thresholds addresses this, although we understand your focus is marine animals.
+
+Could you spare 15–20 minutes, in person at HKU, by phone or online? We would like to learn how often incomplete references lead to misidentification, who relies on DNA identification for invasive-species decisions (government laboratories, consultancies or NGOs), what a misidentification costs them, and whether they find current practice adequate. A recent example would be very helpful. Hearing that this is less of a problem than we assume would be equally useful.
+
+Participation is voluntary. I will send the participant information sheet beforehand.
+
+Please let me know if you would be willing and what time suits you, or suggest a better-placed colleague.
+
+Kind regards,
+[Full name]
+BSc(Bioinformatics) student
+School of Biomedical Sciences, The University of Hong Kong
+[Email]
