@@ -20,7 +20,7 @@ Prepared 3 November 2026. This folder contains the BiomeScan adaptations of the 
 - [Market assessment](market_assessment.md): evidence of existing work and the demand assumptions still to test.
 - [Market sizing](market_sizing.md): bottom-up TAM, SAM and SOM estimates built from official counts and labelled assumptions.
 - [HKU academic contacts](hku_academic_contacts.md): ranked HKU experts for verifying the invasive-species problem and the demand around it (not customer evidence), verified 24 November 2026.
-- [Academic outreach](../../academic%20outreach/README.md): unsent problem-first invitations to the ranked HKU academics, with send order and routing.
+- [Academic outreach](../../academic%20outreach/README.md): unsent problem-first requests for information to the ranked HKU academics, with send order and routing.
 
 The directory includes farm trading names, not a verified incorporation register. If the course requires incorporated companies rather than business operators, confirm its counting rule before using farms toward the quota. Government, conservation and NGO contacts are listed separately and do not inflate the 30-business schedule. Multiple teams within one organization are not independent organization counts or necessarily independent budgets.
 
